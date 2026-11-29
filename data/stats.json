@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T13:05:38.087Z",
+  "fetchedAt": "2026-11-29T13:27:56.637Z",
   "login": "ratman-bit",
   "name": "WatchoDi",
   "publicRepos": 2,
@@ -7,18 +7,14 @@
   "followers": 0,
   "stars": 43,
   "languages": {
+    "JavaScript": 55177,
     "Standard ML": 4834703,
     "C#": 2868553,
-    "PowerShell": 6923,
-    "JavaScript": 55177
+    "PowerShell": 6923
   },
   "contributions": {
     "total": 129,
     "last7": [
-      {
-        "date": "2026-11-22",
-        "contributionCount": 0
-      },
       {
         "date": "2026-11-23",
         "contributionCount": 0
@@ -42,9 +38,13 @@
       {
         "date": "2026-11-28",
         "contributionCount": 0
+      },
+      {
+        "date": "2026-11-29",
+        "contributionCount": 0
       }
     ],
-    "streak": 1
+    "streak": 0
   },
   "featured": {
     "name": "Rewind-IL2CPP-Decompiler",
