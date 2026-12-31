@@ -1,25 +1,21 @@
 {
-  "fetchedAt": "2026-12-30T11:56:17.368Z",
+  "fetchedAt": "2026-12-31T12:24:11.374Z",
   "login": "ratman-bit",
   "name": "WatchoDi",
   "publicRepos": 3,
   "ownRepos": 3,
   "followers": 1,
-  "stars": 69,
+  "stars": 70,
   "languages": {
+    "JavaScript": 55177,
     "Standard ML": 4923293,
     "C#": 3618656,
     "PowerShell": 6923,
-    "Kotlin": 410996,
-    "JavaScript": 55177
+    "Kotlin": 410996
   },
   "contributions": {
     "total": 252,
     "last7": [
-      {
-        "date": "2026-12-24",
-        "contributionCount": 0
-      },
       {
         "date": "2026-12-25",
         "contributionCount": 0
@@ -43,15 +39,19 @@
       {
         "date": "2026-12-30",
         "contributionCount": 0
+      },
+      {
+        "date": "2026-12-31",
+        "contributionCount": 0
       }
     ],
-    "streak": 1
+    "streak": 0
   },
   "featured": {
     "name": "Rewind-IL2CPP-Decompiler",
     "fullName": "ratman-bit/Rewind-IL2CPP-Decompiler",
     "description": "Rewind: a Unity IL2CPP decompiler that rebuilds .NET assemblies with recovered method bodies and C# source from standard-format IL2CPP builds.",
-    "stars": 66,
+    "stars": 67,
     "forks": 8,
     "language": "Standard ML",
     "url": "https://github.com/ratman-bit/Rewind-IL2CPP-Decompiler"
